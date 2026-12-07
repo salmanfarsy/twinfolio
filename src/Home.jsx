@@ -15,8 +15,10 @@ return (
         <h2>Two Worlds. Choose Where You Begin.</h2>
         <p>Step into multi-part speculative fiction and pick a universe below to start reading.</p>
         <div className="button">
-            <a onClick={()=>showModal(true)}>Conflux </a>
-        <Link to="/1/0/0">Greater Mankind</Link>
+            <a onClick={()=>showModal(true)}><h2>Conflux</h2>
+            <p>Written by SalFar</p></a>
+        <Link to="/1/0/0"> <h2>Greater Mankind</h2>
+        <p>Written by Raka</p>   </Link>
         {modal?<PartList onClose={()=>showModal(false)}/>:null}
         </div>
     </div>

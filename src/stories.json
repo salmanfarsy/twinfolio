@@ -249,29 +249,36 @@
                 },
                 {
                     "id":"2: First Drop",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter2.md"
                 },
             
              {
                     "id":"3: The Bridge",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter3.md"
                 },
                 {
                     "id":"4: Full Circle",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter4.md"
                 }, {
                     "id":"5: The Anniversary",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter5.md"
                 },
                 {
                     "id":"6: O:K3BW1S",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter6.md"
                 }, {
                     "id":" 7: The Paper",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter7.md"
                 },
                 {
                     "id":"8: Are You Going to The Brux City?",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter8.md"
                 }, {
                     "id":"9: Welcome to the Jungle",
@@ -280,149 +287,191 @@
                 },
                 {
                     "id":"10: Let It Rain, Make It Flood",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter10.md"
                 }, {
                     "id":" 11 : Caveat",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter11.md"
                 },
                 {
                     "id":"12: The Flood Beneath",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter12.md"
                 }, {
                     "id":"13: Demons?",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter13.md"
                 },
                 {
                     "id":"14: Still Waters Run Deep",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter14.md"
                 }, {
                     "id":"15: Pancakes and People",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter15.md"
                 },
                 {
                     "id":"16: Quiet Currents",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter16.md"
                 }, {
                     "id":"17 : Unexpected Entry",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter17.md"
                 },
                 {
                     "id":"18 : Threshold Tide",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter18.md"
                 }, {
                     "id":"19: Something Hidden Beneath",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter19.md"
                 },
                 {
                     "id":"20: Rising Tides",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter20.md"
                 }, {
                     "id":"21: 9 + 10",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter21.md"
                 },
                 {
                     "id":"22: Conspiracy Theories",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter22.md"
                 }, {
                     "id":"23: The Indulge",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter23.md"
                 },
                 {
                     "id":"24: Cumulonimbus Clouds",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter24.md"
                 }, {
                     "id":"25: Full to the Brim",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter25.md"
                 },
                 {
                     "id":"26 : Dam",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter26.md"
                 }, {
                     "id":"27: Under Construction",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter27.md"
                 },
                 {
                     "id":"28: Clepsydra",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter28.md"
                 }, {
                     "id":"29 : Loops of Rain",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter29.md"
                 },
                 {
                     "id":"30: Meandering",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter30.md"
                 }, {
                     "id":"31: Entering the Blade Arc",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter31.md"
                 },
                 {
                     "id":"32: The Forge",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter32.md"
                 }, {
                     "id":"33: Amber Green",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter33.md"
                 },
                 {
                     "id":"34: Collection",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter34.md"
                 }, {
                     "id":"35: Gentle Waves on an Overflowing River",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter35.md"
                 },
                 {
                     "id":"36: Sharp as Glass, Sweet as Sugar.",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter36.md"
                 }, {
                     "id":"37: The Unexpected Tide",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter37.md"
                 },
                 {
                     "id":"38: Another Wave",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter38.md"
                 }, {
                     "id":"39: Stargazing",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter39.md"
                 },
                 {
                     "id":"40: Looking Up",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter40.md"
                 }, {
                     "id":"41: Rainwater Has No Colour",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter41.md"
                 },
                 {
                     "id":"42: The Silver Haired Dragon",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter42.md"
                 }, {
                     "id":"43: Escape From Lux City",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter43.md"
                 },
                 {
                     "id":"44: The Flood",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter44.md"
                 }, {
                     "id":"45: No Way to Save Her",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter45.md"
                 },
                 {
                     "id":"46: Racing the Flood",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter46.md"
                 }, {
                     "id":"47: Still Breathing",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter47.md"
                 },
                 {
                     "id":"48: January Embers, My Heart Burns There Too",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter48.md"
                 }, {
                     "id":"49: Devon Roy Blaze",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter49.md"
                 },
                 {
                     "id":"50: You Are My Special",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter50.md"
                 }, {
                     "id":"51: Corvus Abyss: Murder",
+                     "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter51.md"
                 },
                 {
@@ -431,31 +480,39 @@
                     "chapter":"/src/assets/stories/Greater Mankind/chapter52.md"
                 }, {
                     "id":"53: Dried Blood",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter53.md"
                 },
                 {
                     "id":"54: Snowchild",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter54.md"
                 }, {
                     "id":" 55: Corvus Abyss: Roost",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter55.md"
                 },
                 {
                     "id":"56 : Black and White, and A Lot of Red",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter56.md"
                 }, {
                     "id":"57: Holding Onto the Evaporating Hopes",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter57.md"
                 },
                 {
                     "id":"58: The Fun is About to Begin",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter58.md"
                 }, {
                     "id":"59: A Dry Letter to Fate",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter59.md"
                 },
                 {
                     "id":"60: The First Nexus",
+                     "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter60.md"
                 }
             ]

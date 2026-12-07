@@ -45,7 +45,7 @@ const Reader = () => {
   }
 
   return (
-    <div style={{ maxWidth: '700px', margin: '40px auto', padding: '0 20px', lineHeight: '1.7' }}>
+    <div  className="reader">
       <Header />
       <h1>{storyTitle} {partId == 0 ? `` : `: Part - ${partId}`}</h1>
       <h2>{partTitle}</h2>

@@ -1,14 +1,12 @@
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+
 body{
   font-family: Arial, sans-serif;
   line-height: 1.6;
   background-color: #f4f4f4;
   color:black;
   width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url(./assets/Images/gargantua-black-1920x1080-9621.jpg) center;
 }
 h1{
   color:black
@@ -60,4 +58,17 @@ header a{
   justify-content: center;
   flex-direction: column;
   align-items: center;
+}
+
+.reader{ max-width: 700px;
+   margin: 40px auto;
+   padding: 0 20px;
+    line-height: 1.7;
+    color: white;
+   }
+.reader h1 , h2{
+  color: white;
+}
+.home h1, h2 , h3, p{
+  color: white;
 }
